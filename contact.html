@@ -1,110 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 20px;
-            flex: 1;
-            text-align: left;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto; /* Pushes footer to the bottom of the page */
-        }
-
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-
-        ul li {
-            margin-bottom: 10px;
-        }
-
-        ul li a {
-            color: #003366;
-            text-decoration: none;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 600px) {
-            section {
-                padding: 10px;
-            }
-
-            ul li {
-                margin-bottom: 8px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="Contact | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Contact</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="honors.html">Honors & Awards</a>
-    </nav>
-
-    <section>
-        <ul>
-            <li>Email: <a href="mailto:engasu24@gmail.com">engasu24@gmail.com</a></li>
-            <li>ORCID: <a href="https://orcid.org/0000-0002-1752-0948" target="_blank">0000-0002-1752-0948</a></li>
-            <li>GitHub: <a href="https://github.com/ed-ntim" target="_blank">GitHub Account</a></li>
-            <li>LinkedIn: <a href="https://www.linkedin.com/" target="_blank">LinkedIn Profile</a></li>
-        </ul>
-    </section>
-
-    <footer>
-        <p>&copy; 2024 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html" class=active aria-current=page>Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>Get in touch</h1><p>Collaboration, questions and opportunities.</p></div></header>
+<section class="block"><div class="wrap" style="max-width:720px">
+<p class="sub" style="font-size:1.05rem">The best way to reach me is by email. I am always happy to discuss research, collaboration and opportunities.</p>
+<a class="contact-row" href="mailto:engasu24@gmail.com"><div class="icon">✉</div><div><b>Email</b>engasu24@gmail.com</div></a>
+<a class="contact-row" href="https://orcid.org/0000-0002-1752-0948" target="_blank" rel="noopener"><div class="icon">🆔</div><div><b>ORCID</b>0000-0002-1752-0948</div></a>
+<a class="contact-row" href="https://github.com/ed-ntim" target="_blank" rel="noopener"><div class="icon">⌥</div><div><b>GitHub</b>github.com/ed-ntim</div></a>
+<a class="contact-row" href="https://www.linkedin.com/" target="_blank" rel="noopener"><div class="icon">in</div><div><b>LinkedIn</b>Profile</div></a>
+</div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

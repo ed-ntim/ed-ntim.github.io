@@ -1,103 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Dr. Edward Ntim Gasu</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 20px;
-            text-align: center;
-            flex: 1;
-        }
-
-        section img {
-            max-width: 200px;
-            height: auto;
-            border-radius: 50%;
-            margin: 20px 0;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto; /* Pushes footer to the bottom of the page */
-        }
-
-        /* Responsive Design */
-        @media (max-width: 600px) {
-            section img {
-                max-width: 150px; /* Adjust image size for small screens */
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="About | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html" class=active aria-current=page>About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>About me</h1><p>Chemist, computational scientist and lifelong learner.</p></div></header>
 
-    <header>
-        <h1>About Me</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="honors.html">Honors & Awards</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <section>
-        <img src="gasu.jpg" alt="Dr. Edward Ntim Gasu">
-        <p>
-            I am a detail-oriented chemist with a focus on applied interfacial research involving both experimental and computational chemistry.
-            My ultimate goal is to advance health and well-being through chemical insights in drug discovery and development. I am currently
-            applying my skill in High-Performance Computing which I obtained recently from The Abdus Salam International Center for Theoretical Physics (ICTP) and
-            Scuola Internazionale Superiore di Studi Avanzati (SISSA) in Trieste, Italy. I am exploring how water molecules interact with ions.
-        </p> 
-        <p>
-            <a href="GasuResumeslk.pdf" target="_blank" style="text-decoration: none; color: #004080; font-weight: bold;">Download My Resume (PDF)</a>
-        </p>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<section class="block"><div class="wrap"><div class="about-grid">
+<div><img src="gasu.jpg" alt="Dr. Edward Ntim Gasu"><p style="margin-top:18px"><a class="btn solid" href="GasuResumeslk.pdf" target="_blank" rel="noopener">Download résumé (PDF)</a></p></div>
+<div>
+<span class="tag teal">Experimental &amp; Computational Chemistry</span><span class="tag">HPC</span><span class="tag">Drug discovery</span>
+<h2 class="title" style="margin-top:10px">A chemist who computes</h2>
+<p>I am a detail-oriented chemist with a focus on applied interfacial research involving both experimental and computational chemistry. My ultimate goal is to advance health and well-being through chemical insights in drug discovery and development.</p>
+<p>I am currently applying my skills in High-Performance Computing, which I obtained recently from The Abdus Salam International Centre for Theoretical Physics (ICTP) and Scuola Internazionale Superiore di Studi Avanzati (SISSA) in Trieste, Italy. I am exploring how water molecules interact with ions.</p>
+</div></div></div></section>
+<section class="block alt"><div class="wrap">
+<h2 class="title">Highlights</h2><p class="sub">A few milestones along the way. See <a href="honors.html">Honors &amp; Awards</a> for more.</p>
+<ul class="timeline">
+<li><div class="year">2024 – 2025</div><h3>Master in High Performance Computing</h3><p style="margin:4px 0 0;color:var(--muted)">ICTP &amp; SISSA, Trieste, Italy</p></li>
+<li><div class="year">2023</div><h3>ICTP Fellowship</h3></li>
+<li><div class="year">2020</div><h3>WARA Ideas Matter Doctoral Fellowship</h3></li>
+<li><div class="year">2016</div><h3>BSc. Chemistry, First Class Honours</h3><p style="margin:4px 0 0;color:var(--muted)">KNUST</p></li>
+</ul></div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

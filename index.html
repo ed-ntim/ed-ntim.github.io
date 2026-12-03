@@ -1,151 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ed's Web</title>
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-            margin: 0;
-            padding: 0;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .container {
-            display: flex;
-            justify-content: space-between;
-            padding: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            flex: 1;
-        }
-
-        .welcome-content {
-            flex: 2;
-            max-width: 600px;
-            text-align: center;
-        }
-
-        .welcome-content img {
-            width: 50%;
-            height: auto;
-            border-radius: 8px;
-            display: block;
-            margin: 0 auto;
-        }
-
-        .news-column {
-            flex: 1;
-            margin-left: 20px;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 600px) {
-            .container {
-                flex-direction: column;
-                padding: 10px;
-            }
-
-            .welcome-content img {
-                width: 100%;
-            }
-
-            .news-column {
-                margin-left: 0;
-                margin-top: 20px;
-            }
-        }
-
-        @media (min-width: 601px) and (max-width: 1024px) {
-            .welcome-content img {
-                width: 50%;
-            }
-
-            .news-column {
-                margin-left: 20px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Edward Ntim Gasu | Chemist & Computational Scientist</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="Dr. Edward Ntim Gasu | Chemist & Computational Scientist">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <h1>Dr. Edward Ntim Gasu</h1>
-        <p>Chemist Specializing in Experimental and Computational Chemistry</p>
-    </header>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html" class=active aria-current=page>Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="honors.html">Honors & Awards</a>
-        <a href="contact.html">Contact</a>
-        <a href="news.html">News</a>
-    </nav>
 
-    <div class="container">
-        <div class="welcome-content">
-            <img src="welcome.png" alt="Welcome Image">
-            <h2>Welcome !!!</h2>
-            <p>
-                Explore my research, projects, and more as I continue to advance the field of chemistry and computational sciences. Stay tuned for updates and news on my latest work and achievements.
-            </p>
-        </div>
+<header class="hero"><div class="wrap">
+<div>
+<span class="eyebrow">Chemist · Computational Scientist</span>
+<h1>Dr. Edward Ntim Gasu</h1>
+<p class="lead">Applied interfacial research across experimental and computational chemistry, using high-performance computing to advance drug discovery and human health.</p>
+<div class="btns"><a class="btn primary" href="research.html">View research</a><a class="btn ghost" href="GasuResumeslk.pdf" target="_blank" rel="noopener">Download résumé</a><a class="btn ghost" href="contact.html">Get in touch</a></div>
+</div>
+<div class="portrait"><img src="gasu.jpg" alt="Portrait of Dr. Edward Ntim Gasu"></div>
+</div></header>
 
-        <div class="news-column">
-            <h3>Latest News</h3>
-            <div class="news-item">
-                <a href="news.html#latest-news-item1">Done! Not Dusted: MHPC Project Thesis Defense</a>
-            </div>
-            <div class="news-item">
-                <a href="news.html#latest-news-item2">Lessons from African Biophysics Workshop on Experimental and Computational Sciences</a>
-            </div>
-            <div class="news-item">
-                <a href="news.html#latest-news-item3">Computational Chemistry Combined With High-Performance Computing</a>
-            </div>
-            <!-- Add more news items as needed -->
-        </div>
-    </div>
+<section class="block"><div class="wrap">
+<h2 class="title">What I work on</h2>
+<p class="sub">From how water molecules interact with ions, to in silico screening of natural products against infectious disease targets.</p>
+<div class="grid g3">
+<div class="card"><div class="icon">⚗</div><h3>Computational Chemistry</h3><p>Molecular docking and molecular dynamics to understand how small molecules and peptides engage biological targets.</p></div>
+<div class="card"><div class="icon">⚡</div><h3>High-Performance Computing</h3><p>Parallel Python, MPI, OpenMP and CUDA to analyse large simulation datasets at scale. Master in HPC, ICTP and SISSA.</p></div>
+<div class="card"><div class="icon">💊</div><h3>Drug Discovery</h3><p>Natural-product inhibitors against SARS-CoV-2 and trypanosomal enzymes, and rationally designed antimicrobial peptides.</p></div>
+</div></div></section>
 
-    <footer>
-        <p>&copy; 2025 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-</body>
+<section class="block alt"><div class="wrap">
+<div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px"><div><h2 class="title">Selected publications</h2><p class="sub" style="margin-bottom:28px">Peer-reviewed work in computational drug discovery and biophysics.</p></div><a href="research.html" style="font-weight:600;margin-bottom:28px">All publications →</a></div>
+<div class="grid g3"><a class="card" href="https://www.tandfonline.com/doi/full/10.1080/07391102.2022.2131626" style="text-decoration:none;color:inherit"><div class="tag teal">Antimicrobial peptides</div><h3 style="font-size:1.02rem;line-height:1.4">Computer-aided design of proline-rich antimicrobial peptides based on the chemophysical properties of a peptide isolated from <em>Olivancillaria hiatula</em></h3></a><a class="card" href="https://onlinelibrary.wiley.com/doi/full/10.1155/2020/5324560" style="text-decoration:none;color:inherit"><div class="tag teal">SARS-CoV-2 · In silico</div><h3 style="font-size:1.02rem;line-height:1.4">Alkaloids from <em>Cryptolepis sanguinolenta</em> as Potential Inhibitors of SARS‐CoV‐2 Viral Proteins: An In Silico Study</h3></a><a class="card" href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2272750" style="text-decoration:none;color:inherit"><div class="tag teal">Chagas disease · Drug discovery</div><h3 style="font-size:1.02rem;line-height:1.4">The Amaryllidaceae alkaloid, montanine, is a potential inhibitor of the <em>Trypanosoma cruzi</em> trans-sialidase enzyme</h3></a></div>
+</div></section>
 
-</html>
+<section class="block"><div class="wrap"><div class="grid g2" style="grid-template-columns:1.2fr 1fr;gap:48px;align-items:start">
+<div><h2 class="title">Latest news</h2><p class="sub">Recent milestones, workshops and updates.</p><a class="news-mini" href="news.html#latest-news-item1"><small>January 7, 2025</small>Done! Not Dusted: MHPC Project Thesis Defense</a><a class="news-mini" href="news.html#latest-news-item2"><small>December 19, 2024</small>Lessons from African Biophysics Workshop on Experimental and Computational Sciences</a><a class="news-mini" href="news.html#latest-news-item3"><small>September 1, 2024</small>Transforming Sustainable Development with HPC: Workshop at Stellenbosch University</a><p style="margin-top:20px"><a href="news.html" style="font-weight:600">More news →</a></p></div>
+<div class="cta" style="text-align:left;padding:36px"><h2>Let's collaborate</h2><p style="margin-left:0">Interested in computational chemistry, HPC or drug discovery? I would be glad to hear from you.</p><a class="btn primary" href="contact.html">Contact me</a></div>
+</div></div></section>
+
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

@@ -1,125 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projects</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            flex: 1;
-            text-align: left;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto;
-        }
-
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            nav a {
-                display: block;
-                margin: 5px 0;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header h1 {
-                font-size: 2em;
-            }
-
-            section {
-                padding: 10px;
-            }
-
-            ul {
-                margin-left: 15px;
-            }
-
-            nav a {
-                font-size: 0.9em;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="Projects | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Projects</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="honors.html">Honors & Awards</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <section>
-        <p>
-            I have led and contributed to several impactful research projects, including:
-        </p>
-        <ul>
-            <li>
-                <strong>Anti-Viral Potential of Alkaloids from "Nibima":</strong> Lead chemist in the discovery of the anti-viral potential of alkaloids from
-                “Nibima” (Ghana’s first FDA-approved herbal medicine for clinical trials against CoVID-19) against SARS-CoV2.
-            </li>
-            <li>
-                <strong>Proline-Rich Antibacterial Peptides:</strong> Designed new antibacterial peptides inspired by the chemophysical properties and biological
-                activities of a marine invertebrate peptide isolate.
-            </li>
-        </ul>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html" class=active aria-current=page>Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>Projects</h1><p>Research projects I have led and contributed to.</p></div></header>
+<section class="block"><div class="wrap"><p class="sub" style="font-size:1.05rem">I have led and contributed to several impactful research projects, including:</p>
+<div class="grid g2">
+<div class="card"><div class="icon">🌿</div><span class="tag teal">Lead chemist</span><h3>Anti-Viral Potential of Alkaloids from &ldquo;Nibima&rdquo;</h3><p>Lead chemist in the discovery of the anti-viral potential of alkaloids from &ldquo;Nibima&rdquo; (Ghana&rsquo;s first FDA-approved herbal medicine for clinical trials against COVID-19) against SARS-CoV-2.</p></div>
+<div class="card"><div class="icon">🧬</div><span class="tag teal">Peptide design</span><h3>Proline-Rich Antibacterial Peptides</h3><p>Designed new antibacterial peptides inspired by the chemophysical properties and biological activities of a marine invertebrate peptide isolate.</p></div>
+</div></div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

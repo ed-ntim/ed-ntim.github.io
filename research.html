@@ -1,174 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Research & Publications</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 20px;
-            flex: 1;
-        }
-
-        .publication-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-            justify-items: center;
-        }
-
-        /* .publication-item {
-            background-color: white;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            max-width: 300px;
-            text-align: center;
-        }
-
-        .publication-item img {
-            width: 100%;
-            height: auto;
-            display: block;
-        } */
-        .publication-item img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;          /* Ensures uniform size with cropping */
-            border: 2px solid #ccc;
-            border-radius: 6px;
-            padding: 4px;
-            background-color: #fff;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .publication-item img:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
-        }
-
-        .publication-item a {
-            display: block;
-            padding: 10px;
-            text-decoration: none;
-            color: #003366;
-            background-color: #e6e6e6;
-            border-top: 1px solid #ddd;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto; /* Pushes footer to the bottom of the page */
-        }
-
-        /* Responsive Design */
-        @media (max-width: 600px) {
-            .publication-item {
-                max-width: 100%;
-            }
-
-            .publication-item img {
-                max-width: 100%; /* Adjust image size for small screens */
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research & Publications | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="Research & Publications | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Research & Publications</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="honors.html">Honors & Awards</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <section>
-        <p>
-            My research interests span a broad range of topics in chemistry, biology, and scientific computing, with a particular focus on computational methods in drug discovery. 
-            <br>
-            Below are some of my key publications:
-        </p>
-        <div class="publication-grid">
-            <div class="publication-item">
-                <img src="graphical_abstract.png" alt="Publication 1">
-                <a href="https://www.tandfonline.com/doi/full/10.1080/07391102.2022.2131626">
-                    Computer-aided design of proline-rich antimicrobial peptides based on the chemophysical properties of a peptide isolated from <span style="font-style: italic;">Olivancillaria hiatula</span>
-                </a>
-            </div>
-            <div class="publication-item">
-                <img src="pc3.gif" alt="Publication 2">
-                <a href="https://onlinelibrary.wiley.com/doi/full/10.1155/2020/5324560">
-                    Alkaloids from  <span style="font-style: italic;">Cryptolepis sanguinolenta</span> as Potential Inhibitors of SARS‐CoV‐2 Viral Proteins: An In Silico Study
-                </a>
-            </div>
-            <div class="publication-item">
-                <img src="tbsd_a_2272750_uf0001_c.jpg" alt="Publication 3">
-                <a href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2272750">
-                    The Amaryllidaceae alkaloid, montanine, is a potential inhibitor of the <span style="font-style: italic;">Trypanosoma cruzi</span> trans-sialidase enzyme
-                </a>
-            </div>
-            <div class="publication-item">
-                <img src="alpha.PNG" alt="Publication 4">
-                <a href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2247084">
-                    In silico identification of α-bisabolol and letestuianin C as potential inhibitors of <span style="font-style: italic;">Trypanosoma brucei</span> trypanothione reductase
-                </a>
-            </div>
-            <div class="publication-item">
-                <img src="tbsd_a_2292297_uf0001_c.jpg" alt="Publication 5">
-                <a href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2292297">
-                    Molecular insights into the differential membrane targeting of maximin 1 in prokaryotic and eukaryotic cells
-                </a>
-            </div>
-            <!-- Additional publications can be added similarly -->
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html" class=active aria-current=page>Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>Research &amp; Publications</h1><p>Computational methods in drug discovery and biophysics.</p></div></header>
+<section class="block"><div class="wrap">
+<p class="sub" style="font-size:1.05rem">My research interests span chemistry, biology and scientific computing, with a particular focus on computational methods in drug discovery. Below are some of my key publications.</p>
+<article class="pub"><div class="thumb"><img src="graphical_abstract.png" alt="Graphical abstract for publication 1" loading="lazy"></div>
+<div><div class="num">Publication 01 · Antimicrobial peptides</div><h3 style="margin-top:6px"><a href="https://www.tandfonline.com/doi/full/10.1080/07391102.2022.2131626" target="_blank" rel="noopener">Computer-aided design of proline-rich antimicrobial peptides based on the chemophysical properties of a peptide isolated from <em>Olivancillaria hiatula</em></a></h3><a class="read" href="https://www.tandfonline.com/doi/full/10.1080/07391102.2022.2131626" target="_blank" rel="noopener">Read the paper →</a></div></article><article class="pub"><div class="thumb"><img src="pc3.gif" alt="Graphical abstract for publication 2" loading="lazy"></div>
+<div><div class="num">Publication 02 · SARS-CoV-2 · In silico</div><h3 style="margin-top:6px"><a href="https://onlinelibrary.wiley.com/doi/full/10.1155/2020/5324560" target="_blank" rel="noopener">Alkaloids from <em>Cryptolepis sanguinolenta</em> as Potential Inhibitors of SARS‐CoV‐2 Viral Proteins: An In Silico Study</a></h3><a class="read" href="https://onlinelibrary.wiley.com/doi/full/10.1155/2020/5324560" target="_blank" rel="noopener">Read the paper →</a></div></article><article class="pub"><div class="thumb"><img src="tbsd_a_2272750_uf0001_c.jpg" alt="Graphical abstract for publication 3" loading="lazy"></div>
+<div><div class="num">Publication 03 · Chagas disease · Drug discovery</div><h3 style="margin-top:6px"><a href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2272750" target="_blank" rel="noopener">The Amaryllidaceae alkaloid, montanine, is a potential inhibitor of the <em>Trypanosoma cruzi</em> trans-sialidase enzyme</a></h3><a class="read" href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2272750" target="_blank" rel="noopener">Read the paper →</a></div></article><article class="pub"><div class="thumb"><img src="alpha.PNG" alt="Graphical abstract for publication 4" loading="lazy"></div>
+<div><div class="num">Publication 04 · Trypanosomiasis · Drug discovery</div><h3 style="margin-top:6px"><a href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2247084" target="_blank" rel="noopener">In silico identification of α-bisabolol and letestuianin C as potential inhibitors of <em>Trypanosoma brucei</em> trypanothione reductase</a></h3><a class="read" href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2247084" target="_blank" rel="noopener">Read the paper →</a></div></article><article class="pub"><div class="thumb"><img src="tbsd_a_2292297_uf0001_c.jpg" alt="Graphical abstract for publication 5" loading="lazy"></div>
+<div><div class="num">Publication 05 · Membrane biophysics</div><h3 style="margin-top:6px"><a href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2292297" target="_blank" rel="noopener">Molecular insights into the differential membrane targeting of maximin 1 in prokaryotic and eukaryotic cells</a></h3><a class="read" href="https://www.tandfonline.com/doi/abs/10.1080/07391102.2023.2292297" target="_blank" rel="noopener">Read the paper →</a></div></article></div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

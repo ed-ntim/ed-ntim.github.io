@@ -1,101 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Honors & Awards</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 20px;
-            flex: 1;
-            text-align: left;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto; /* Pushes footer to the bottom of the page */
-        }
-
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 600px) {
-            section {
-                padding: 10px;
-            }
-
-            ul {
-                margin-left: 15px;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Honors & Awards | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="Honors & Awards | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Honors & Awards</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <section>
-        <ul>
-            <li>The Abdus Salam International Center for Theoretical Physics (ICTP) Fellowship, 2023.</li>
-            <li>West African Research Association (WARA) Ideas Matter Doctoral Fellowship, 2020.</li>
-            <li>2nd Best Poster Presenter, 7th GSA Research Seminar, 2018.</li>
-            <li>BSc. Chemistry, First Class Honours, 50th Congregation, KNUST, 2016.</li>
-        </ul>
-    </section>
-
-    <footer>
-        <p>&copy; 2024 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html" class=active aria-current=page>Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>Honors &amp; Awards</h1><p>Fellowships, prizes and academic distinctions.</p></div></header>
+<section class="block"><div class="wrap" style="max-width:760px"><ul class="timeline"><li><div class="year">2023</div><h3>ICTP Fellowship</h3><p style="margin:4px 0 0;color:var(--muted)">The Abdus Salam International Centre for Theoretical Physics</p></li><li><div class="year">2020</div><h3>WARA Ideas Matter Doctoral Fellowship</h3><p style="margin:4px 0 0;color:var(--muted)">West African Research Association</p></li><li><div class="year">2018</div><h3>2nd Best Poster Presenter</h3><p style="margin:4px 0 0;color:var(--muted)">7th GSA Research Seminar</p></li><li><div class="year">2016</div><h3>BSc. Chemistry, First Class Honours</h3><p style="margin:4px 0 0;color:var(--muted)">50th Congregation, KNUST</p></li></ul></div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

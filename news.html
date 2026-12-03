@@ -1,201 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>News - Dr. Edward Ntim Gasu</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.5em;
-        }
-
-        header p {
-            font-size: 1.2em;
-            margin-top: 10px;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        .news-container {
-            padding: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            flex: 1;
-        }
-
-        .news-item {
-            background-color: white;
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            margin-bottom: 20px;
-            padding: 15px;
-            display: flex;
-            flex-direction: column;
-            align-items: flex-start;
-        }
-
-        .news-item img {
-            width: 100%;
-            height: auto;
-            max-width: 200px;
-            border-radius: 8px;
-            margin-bottom: 10px;
-        }
-
-        .news-item h2 {
-            margin-top: 0;
-            font-size: 1.5em;
-        }
-
-        .news-item p {
-            margin: 5px 0;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            .news-item {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-            }
-
-            .news-item img {
-                width: 100%;
-                max-width: 100%;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header h1 {
-                font-size: 2em;
-            }
-
-            header p {
-                font-size: 1em;
-            }
-
-            nav a {
-                display: block;
-                margin: 5px 0;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>News | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="News | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Dr. Edward Ntim Gasu</h1>
-        <p>News and Updates</p>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="skills.html">Skills & Expertise</a>
-        <a href="honors.html">Honors & Awards</a>
-        <a href="contact.html">Contact</a>
-        <a href="news.html">News</a>
-    </nav>
-
-    <div class="news-container">
-        <div class="news-item">
-            <img src="hpc_defense.jpg" alt="Photo from MHPC Project Thesis Defense">
-            <div>
-                <h2><a href="https://www.mhpc.it/students/ntim-edward-gasu-433">Done! Not Dusted: MHPC Project Thesis Defense</a></h2>
-                <p>Published on: January 07, 2025</p>
-                <p>
-                    Chemistry and Physics have evolved in recent times amidst growing global challenges. Breakthroughs in both subjects arguably relied on theory and experiments. Both experiment and theory are clients of scientific computing. 
-                    As data grows exponentially in both areas, performing calculations on large datasets become a challenge. During my thesis work, I contributed to feature modification of the 
-                    Python-based analysis pipeline used to automatically detect how water molecules re-orient themselves under dynamic conditions. In a nutshell, I leveraged binary input processing, multiprocessing,
-                    and data-parallelism approaches in Python to achieve substantial performance gains. This (<a href="https://iris.sissa.it/handle/20.500.11767/145290">Thesis Publication</a>), together with results from my coursework, led to the award of the title of "Master in High Performance Computing". 
-                    My journey was quadratically strenuous, as any worthwhile endeavor may demand. The mentorship, support, and encouragement of Professors Ivan Girotto, Ali Hassanali, and Natalia Manko were crucial 
-                    to my successful completion.  
-                </p>
-            </div>
-        </div>
-        
-        <div class="news-item">
-            <img src="PHOTO_3973.jpg" alt="Photo from African Biophysics Workshop">
-            <div>
-                <h2><a href="https://indico.ictp.it/event/10511">Lessons from African Biophysics Workshop on Experimental and Computational Sciences</a></h2>
-                <p>Published on: December 19, 2024</p>
-                <p>
-                    I had the rare opportunity to participate in the CECAM & ICTP-EAIFR sponsored Workshop on Experimental and Computational Biophysics. 
-                    I was exposed to recent advances in experimental methods such as atomic-force microscopy and structural biology, as well as 
-                    computational approaches within the common theme of drug design and drug delivery. I also learnt valuable soft-skills for scientific and economic engagements.
-                    The structure of the meetings made it possible to interact with the speakers and participants at length. 
-                    Kigali was fantastic, from the airport to the hotel, and across the beautiful landscape to the East African Institute for Fundamental Research (ICTP-EAIFR).
-                    Social hangouts with other participants from countries like Ethiopia, Cameroon, and the Democratic Republic of Congo gave me a richer taste of African culture. 
-                </p>
-            </div>
-        </div>
-        
-
-        <div class="news-item">
-            <img src="Group_Photo_smr3828.jpg" alt="Photo from HPC For Sustainable Development Workshop">
-            <div>
-                <h2><a href="https://indico.ictp.it/event/10162">Transforming Sustainable Development with HPC: Workshop at Stellenbosch University</a></h2>
-                <p>Published on: September 1, 2024</p>
-                <p>
-                    I had an exhilarating opportunity to dive into the world of high-performance computing (HPC) and its groundbreaking role in advancing the United Nations Sustainable Development Goals (SDGs). 
-                    At Stellenbosch University, we explored how HPC is revolutionizing efforts towards "Good Health and Well-Being" (SDG 3). The potential of HPC to drive precision medicine and innovative solutions promises to pave the way for significant advancements in global health.
-                </p>
-            </div>       
-        </div>
-
-        
-
-        <!-- Add more news items as needed -->
-
-    </div>
-
-    <footer>
-        <p>&copy; 2025 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html">Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html" class=active aria-current=page>News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>News &amp; Updates</h1><p>Workshops, milestones and reflections.</p></div></header>
+<section class="block"><div class="wrap"><article class="news" id="latest-news-item1"><img src="hpc_defense.jpg" alt="Photo from the MHPC thesis defense" loading="lazy"><div class="body"><time>January 7, 2025</time><h2><a href="https://www.mhpc.it/students/ntim-edward-gasu-433" target="_blank" rel="noopener">Done! Not Dusted: MHPC Project Thesis Defense</a></h2><p>Chemistry and Physics have evolved in recent times amidst growing global challenges. Breakthroughs in both subjects arguably relied on theory and experiments, and both are clients of scientific computing. As data grows exponentially, performing calculations on large datasets becomes a challenge. During my thesis work, I contributed to feature modification of the Python-based analysis pipeline used to automatically detect how water molecules re-orient themselves under dynamic conditions. I leveraged binary input processing, multiprocessing, and data-parallelism approaches in Python to achieve substantial performance gains. This (<a href="https://iris.sissa.it/handle/20.500.11767/145290">Thesis Publication</a>), together with results from my coursework, led to the award of the title of &ldquo;Master in High Performance Computing&rdquo;. My journey was quadratically strenuous, as any worthwhile endeavor may demand. The mentorship, support, and encouragement of Professors Ivan Girotto, Ali Hassanali, and Natalia Manko were crucial to my successful completion.</p></div></article><article class="news" id="latest-news-item2"><img src="PHOTO_3973.jpg" alt="Photo from the African Biophysics Workshop" loading="lazy"><div class="body"><time>December 19, 2024</time><h2><a href="https://indico.ictp.it/event/10511" target="_blank" rel="noopener">Lessons from African Biophysics Workshop on Experimental and Computational Sciences</a></h2><p>I had the rare opportunity to participate in the CECAM &amp; ICTP-EAIFR sponsored Workshop on Experimental and Computational Biophysics. I was exposed to recent advances in experimental methods such as atomic-force microscopy and structural biology, as well as computational approaches within the common theme of drug design and drug delivery. I also learnt valuable soft-skills for scientific and economic engagements. Kigali was fantastic, from the airport to the hotel, and across the beautiful landscape to the East African Institute for Fundamental Research (ICTP-EAIFR). Social hangouts with other participants from countries like Ethiopia, Cameroon, and the Democratic Republic of Congo gave me a richer taste of African culture.</p></div></article><article class="news" id="latest-news-item3"><img src="Group_Photo_smr3828.jpg" alt="Group photo from the HPC workshop at Stellenbosch University" loading="lazy"><div class="body"><time>September 1, 2024</time><h2><a href="https://indico.ictp.it/event/10162" target="_blank" rel="noopener">Transforming Sustainable Development with HPC: Workshop at Stellenbosch University</a></h2><p>I had an exhilarating opportunity to dive into the world of high-performance computing (HPC) and its groundbreaking role in advancing the United Nations Sustainable Development Goals (SDGs). At Stellenbosch University, we explored how HPC is revolutionizing efforts towards &ldquo;Good Health and Well-Being&rdquo; (SDG 3). The potential of HPC to drive precision medicine and innovative solutions promises to pave the way for significant advancements in global health.</p></div></article></div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

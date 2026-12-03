@@ -1,119 +1,26 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Skills & Expertise</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
-            margin: 0;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
-
-        header {
-            background-color: #003366;
-            color: white;
-            padding: 20px;
-            text-align: center;
-        }
-
-        nav {
-            text-align: center;
-            background-color: #004080;
-            padding: 10px;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-            font-weight: bold;
-        }
-
-        section {
-            padding: 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            flex: 1;
-            text-align: left;
-        }
-
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 10px;
-            margin-top: auto;
-        }
-
-        ul {
-            list-style-type: disc;
-            margin-left: 20px;
-        }
-
-        /* Responsive Design */
-        @media (max-width: 768px) {
-            nav a {
-                display: block;
-                margin: 5px 0;
-            }
-        }
-
-        @media (max-width: 480px) {
-            header h1 {
-                font-size: 2em;
-            }
-
-            section {
-                padding: 10px;
-            }
-
-            ul {
-                margin-left: 15px;
-            }
-
-            nav a {
-                font-size: 0.9em;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills & Expertise | Dr. Edward Ntim Gasu</title>
+<meta name="description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:title" content="Skills & Expertise | Dr. Edward Ntim Gasu">
+<meta property="og:description" content="Dr. Edward Ntim Gasu: chemist working at the interface of experimental and computational chemistry, high-performance computing and drug discovery.">
+<meta property="og:image" content="gasu.jpg">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-    <header>
-        <h1>Skills & Expertise</h1>
-    </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About Me</a>
-        <a href="research.html">Research & Publications</a>
-        <a href="projects.html">Projects</a>
-        <a href="honors.html">Honors & Awards</a>
-        <a href="contact.html">Contact</a>
-    </nav>
-
-    <section>
-        <ul>
-            <li>Proficient in Windows, Linux, and Git environments.</li>
-            <li>Programming: C/C++, Fortran, Python (Machine intelligence, Scripting).</li>
-            <li>High-performance computing: MPI, CUDA, OpenMP, PETSc, DealII.</li>
-            <li>Molecular simulations: Docking, Molecular Dynamics, Quantum Computing.</li>
-            <li>Strong communication, teamwork, and leadership skills.</li>
-        </ul>
-    </section>
-
-    <footer>
-        <p>&copy; 2025 Dr. Edward Ntim Gasu | All Rights Reserved</p>
-    </footer>
-
-</body>
-
-</html>
+<nav class="site-nav"><div class="wrap">
+<a class="brand" href="index.html">Edward Ntim <span>Gasu</span></a>
+<button class="menu-btn" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">Menu</button>
+<ul class="links"><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="research.html">Research</a></li><li><a href="projects.html">Projects</a></li><li><a href="skills.html" class=active aria-current=page>Skills</a></li><li><a href="honors.html">Honors</a></li><li><a href="news.html">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div></nav>
+<header class="page-head"><div class="wrap"><h1>Skills &amp; Expertise</h1><p>Tools and methods I use day to day.</p></div></header>
+<section class="block"><div class="wrap"><div class="grid g3"><div class="card skill-cat"><div class="icon">🖥</div><h3>Computing environments</h3><div class="chips"><span class='tag teal'>Windows</span><span class='tag teal'>Linux</span><span class='tag teal'>Git</span></div></div><div class="card skill-cat"><div class="icon">💻</div><h3>Programming</h3><div class="chips"><span class='tag '>C/C++</span><span class='tag '>Fortran</span><span class='tag '>Python</span><span class='tag '>Machine intelligence</span><span class='tag '>Scripting</span></div></div><div class="card skill-cat"><div class="icon">⚡</div><h3>High-performance computing</h3><div class="chips"><span class='tag teal'>MPI</span><span class='tag teal'>CUDA</span><span class='tag teal'>OpenMP</span><span class='tag teal'>PETSc</span><span class='tag teal'>deal.II</span></div></div><div class="card skill-cat"><div class="icon">⚗</div><h3>Molecular simulation</h3><div class="chips"><span class='tag '>Docking</span><span class='tag '>Molecular dynamics</span><span class='tag '>Quantum computing</span></div></div><div class="card skill-cat"><div class="icon">🤝</div><h3>Professional</h3><div class="chips"><span class='tag teal'>Communication</span><span class='tag teal'>Teamwork</span><span class='tag teal'>Leadership</span></div></div></div></div></section>
+<footer class="site"><div class="wrap">
+<span>&copy; 2025 Dr. Edward Ntim Gasu. All rights reserved.</span>
+<span><a href="mailto:engasu24@gmail.com">Email</a><a href="https://orcid.org/0000-0002-1752-0948">ORCID</a><a href="https://github.com/ed-ntim">GitHub</a><a href="GasuResumeslk.pdf">Résumé</a></span>
+</div></footer>
+</body></html>

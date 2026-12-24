@@ -69,6 +69,10 @@ h2.title{font-family:var(--serif);font-size:1.9rem;margin:0 0 8px;letter-spacing
 .group-roster ul{list-style:none;margin:0;padding:0}
 .group-roster li{color:var(--muted);font-size:.88rem;line-height:1.45}
 .group-roster strong{display:block;color:var(--ink)}
+.group-members li{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;align-items:start}
+.member-photo-placeholder{width:80px;aspect-ratio:7/9;display:grid;place-items:center;border:1px dashed var(--line);border-radius:8px;background:var(--blue-soft);color:var(--muted);font-size:.75rem}
+.member-details span{display:block;color:var(--muted);font-size:.84rem;line-height:1.4}
+.member-details p{margin:6px 0 0;color:var(--muted);font-size:.84rem;line-height:1.45}
 .icon{width:44px;height:44px;border-radius:12px;background:var(--teal-soft);color:var(--teal);display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px}
 .tag{display:inline-block;padding:4px 11px;border-radius:99px;background:var(--blue-soft);color:var(--blue);font-size:.8rem;font-weight:600;margin:0 6px 8px 0}
 .tag.teal{background:var(--teal-soft);color:var(--teal)}
